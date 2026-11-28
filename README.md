@@ -154,6 +154,27 @@ python -c "import pydantic, pydantic_core; print(pydantic.__version__, pydantic_
 
 Then rerun the tests and start the CLI. If using the virtual environment without activation, replace `python` with `.\.venv\Scripts\python.exe`.
 
+## Push changes to GitHub
+
+The commands below assume the repository is already cloned and your current branch is `main`. Open PowerShell in the project folder, review your changes, then commit and push:
+
+```powershell
+git status
+git add -A
+git status
+git commit -m "Describe your changes"
+git push origin main
+```
+
+Check that `.env` is not listed in the files to be committed. It contains secrets and is excluded by `.gitignore`; never commit API keys. If GitHub asks you to sign in, complete the prompt using Git Credential Manager or your configured SSH key. Do not put a token or password in the command.
+
+To get a local copy before making changes, clone the repository first:
+
+```powershell
+git clone https://github.com/sidhant97/sunrise-hostel-concierge.git
+cd sunrise-hostel-concierge
+```
+
 ## Reference prompts and expected trace behavior
 
 `run_reference_prompts.py` executes these prompts in order, preserving orchestrator memory between turns:
