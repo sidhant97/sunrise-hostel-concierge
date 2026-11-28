@@ -1,0 +1,51 @@
+[
+  {
+    "id": "veg-sandwich",
+    "name": "Veg Sandwich",
+    "price": 7.5,
+    "allergens": ["gluten", "dairy"],
+    "stock": 12
+  },
+  {
+    "id": "coffee",
+    "name": "Coffee",
+    "price": 3.0,
+    "allergens": [],
+    "stock": 20
+  },
+  {
+    "id": "peanut-toast",
+    "name": "Peanut Butter Toast",
+    "price": 4.5,
+    "allergens": ["gluten", "peanuts"],
+    "stock": 8
+  },
+  {
+    "id": "fruit-bowl",
+    "name": "Seasonal Fruit Bowl",
+    "price": 5.0,
+    "allergens": [],
+    "stock": 0
+  },
+  {
+    "id": "pancakes",
+    "name": "Pancakes",
+    "price": 6.5,
+    "allergens": ["gluten", "dairy", "eggs"],
+    "stock": 10
+  },
+  {
+    "id": "lentil-soup",
+    "name": "Lentil Soup",
+    "price": 6.0,
+    "allergens": [],
+    "stock": 9
+  },
+  {
+    "id": "green-salad",
+    "name": "Green Salad",
+    "price": 6.5,
+    "allergens": [],
+    "stock": 7
+  }
+]

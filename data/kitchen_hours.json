@@ -1,0 +1,17 @@
+{
+  "current_time": "09:00",
+  "meals": {
+    "Breakfast": {
+      "opens": "07:00",
+      "closes": "10:00"
+    },
+    "Lunch": {
+      "opens": "12:00",
+      "closes": "15:00"
+    },
+    "Dinner": {
+      "opens": "18:00",
+      "closes": "21:00"
+    }
+  }
+}
