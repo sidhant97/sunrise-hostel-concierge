@@ -2,6 +2,15 @@
 
 A Python 3.11+ multi-agent concierge with a four-tool MCP server, trusted guest context, human approval for writes, and bounded model/tool execution.
 
+## Deliverables & Project Assets
+
+* **Source Code Repository :** [sunrise-hostel-concierge](https://github.com/sidhant97/sunrise-hostel-concierge)
+* **Working Application:** Fully functional Python 3.11+ interactive CLI (main.py) and automated reference prompt runner (run_reference_prompts.py) backed by a four-tool MCP stdio server, mock JSON datasets (guests.json, menu.json, kitchen_hours.json), and an offline pytest verification suite..
+* **Backup Source Code:** [Google Drive Link]
+* **Demonstration Video :** [[Google Drive Link]()] *(walkthrough showcasing prompt R3 with human-in-the-loop order approval, prompt R5 invoking both Booking and Kitchen specialists, and TurnBudget loop-stopping enforcement).*
+
+
+
 ## Architecture
 
 ```text
@@ -154,26 +163,6 @@ python -c "import pydantic, pydantic_core; print(pydantic.__version__, pydantic_
 
 Then rerun the tests and start the CLI. If using the virtual environment without activation, replace `python` with `.\.venv\Scripts\python.exe`.
 
-## Push changes to GitHub
-
-The commands below assume the repository is already cloned and your current branch is `main`. Open PowerShell in the project folder, review your changes, then commit and push:
-
-```powershell
-git status
-git add -A
-git status
-git commit -m "Describe your changes"
-git push origin main
-```
-
-Check that `.env` is not listed in the files to be committed. It contains secrets and is excluded by `.gitignore`; never commit API keys. If GitHub asks you to sign in, complete the prompt using Git Credential Manager or your configured SSH key. Do not put a token or password in the command.
-
-To get a local copy before making changes, clone the repository first:
-
-```powershell
-git clone https://github.com/sidhant97/sunrise-hostel-concierge.git
-cd sunrise-hostel-concierge
-```
 
 ## Reference prompts and expected trace behavior
 
